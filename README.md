@@ -1,5 +1,5 @@
 <h2>Python Automation</h2>
-<br/>
+
 <p>A collection of real-world Python automation scripts designed to reduce manual work and improve productivity.</p>
 <br/>
 <h2>Features</h2>
@@ -13,8 +13,8 @@ File organization and cleanup <br/>
 Scheduled workflow automation <br/>
 Data validation and transformation <br/>
 Business reporting utilities <br/>
+<h2>Technologies</h2>
 <br/>
-<b>Technologies</b>
 Python <br/>
 Pandas <br/>
 OpenPyXL <br/>
