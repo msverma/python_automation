@@ -4,7 +4,7 @@ from email.message import EmailMessage
 
 from dotenv import load_dotenv      # pip install python-dotenv
 
-load_dotenv()                       # reads GMAIL_ADDRESS and GMAIL_APP_PASSWORD from the .env file
+load_dotenv()             # reads GMAIL_ADDRESS and GMAIL_APP_PASSWORD from the .env file
 
 
 def sendMail():
