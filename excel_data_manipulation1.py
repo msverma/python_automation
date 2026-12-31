@@ -2,7 +2,7 @@
 # converts column data types, adds calculated fields,
 # and saves the result to a new Excel file.
 # it delete records based on one or more columns value, 
-# add calculation columns, change data types (text to number, number to text) and save the result to a new file
+# add calculation columns, change data types (text to number number to text) and save the result to a new file
 
 
 from pathlib import Path
